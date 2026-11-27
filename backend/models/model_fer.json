@@ -1,0 +1,20 @@
+{
+  "label": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad",
+    "surprise"
+  ],
+  "masukan": "grayscale 48x48, nilai piksel 0-255 (normalisasi di dalam model)",
+  "seed_terpilih": 42,
+  "dipilih_berdasarkan": "macro-F1 validasi tertinggi",
+  "akurasi_uji": 0.6297593664331405,
+  "macro_f1_uji": 0.6029336596299889,
+  "smoke_test": false,
+  "dibuat": "2026-11-01T12:05:31",
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2"
+}

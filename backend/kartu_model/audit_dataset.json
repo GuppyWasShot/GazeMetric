@@ -1,0 +1,37 @@
+{
+  "berkas_rusak": [],
+  "latih": {
+    "kosong": 12,
+    "duplikat_dibuang": 1168,
+    "duplikat_label_berbeda_dibuang": 96,
+    "contoh_kosong": [
+      "train/angry/Training_10131352.jpg",
+      "train/angry/Training_28756096.jpg",
+      "train/angry/Training_32571770.jpg",
+      "train/angry/Training_52563817.jpg",
+      "train/angry/Training_78540321.jpg",
+      "train/angry/Training_96772745.jpg",
+      "train/angry/Training_99531165.jpg",
+      "train/happy/Training_87607167.jpg",
+      "train/neutral/Training_3542668.jpg",
+      "train/neutral/Training_89335926.jpg"
+    ]
+  },
+  "uji": {
+    "kosong": 1,
+    "duplikat_dibuang": 81,
+    "duplikat_label_berbeda_dibuang": 9,
+    "contoh_kosong": [
+      "test/angry/PublicTest_5543497.jpg"
+    ]
+  },
+  "uji_identik_dengan_latih_dibuang": 521,
+  "jumlah_awal": {
+    "latih": 28709,
+    "uji": 7178
+  },
+  "jumlah_setelah_audit": {
+    "latih": 27433,
+    "uji": 6566
+  }
+}
