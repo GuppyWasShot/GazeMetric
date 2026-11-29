@@ -1,7 +1,12 @@
-data/
-.venv/
-frontend/node_modules/
-frontend/dist/
+# Pola diawali "/" hanya berlaku di folder utama repo
+# (tanpa "/", "data/" juga mengecualikan frontend/src/data/ yang berisi kode).
+
+# Hasil analisis dan video unggahan (lokal di tiap komputer, jangan di-commit)
+/data/
+/.venv/
+
+/frontend/node_modules/
+/frontend/dist/
 __pycache__/
 *.pyc
 .pytest_cache/
